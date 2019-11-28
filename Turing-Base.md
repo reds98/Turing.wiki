@@ -1,1 +1,1 @@
-In this will go  the most important stuff about Tuirng base 
+In this will go  the most important stuff about Turing base 
