@@ -1,0 +1,3 @@
+The main idea of Turing functioning is creating a simple base in which the person can interact and this simple base handle the  communication between all the other parts.
+Beside this is going to have different "modules" in which each module is going to add different  functionalities to it, Doing this with the hope that Turing functionalities can be worked  and tested separately.
+Other important reason about this kind of Architecture of the software is that  probably there are some functionalities that are not going  to be very important  for some users and making this Turing more customizable   
